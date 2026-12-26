@@ -16,18 +16,22 @@ export const k = kaplay({
   buttons: {
     left: {
       keyboard: ['left', 'a'],
+      keyboardCode: ['KeyA'],
       gamepad: ['dpad-left'],
     },
     right: {
       keyboard: ['right', 'd'],
+      keyboardCode: ['KeyD'],
       gamepad: ['dpad-right'],
     },
     jump: {
       keyboard: ['space', 'up', 'w', 'l', 'x'],
+      keyboardCode: ['KeyW', 'KeyL', 'KeyX'],
       gamepad: ['south'],
     },
     action: {
       keyboard: ['k', 'z'],
+      keyboardCode: ['KeyK', 'KeyZ'],
       gamepad: ['east'],
     },
   },
